@@ -1,0 +1,1787 @@
+# --- SJC syminfo--- #
+
+BaseAddress: 0x00100000
+Image size: 116220 b = 114 kb
+Code size: 46413 b = 46 kb in 241 methods
+Strings: 61 with 881 characters using 5728 b = 6 kb
+ramInitAddr: 0x00000000, ramInitSize: 0 b, constMemorySize: 22000 b = 22 kb
+In-image symbol size: 37816 b = 37 kb
+
+----------
+struct java.lang.STRUCT (may be reduced to protected) 
+clssRelocTableEntries: 0, clssScalarTableSize: 0
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 0, instScalarTableSize: 0, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class java.lang.FLASH at 00100100
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.vesa.GraphicsDriver (may be reduced to package private) at 00100148
+clssRelocTableEntries: 14, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC  abstract: void setTextMode() (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD8  abstract: void setGraphics320x200Mode() (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD4  abstract: void setPixel(int,int,int) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD0  abstract: void drawLine(int,int[]) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFCC  abstract: int getStartAddress() (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFC8->00000000: boolean setMode(int,int,int,boolean) (may be reduced to protected) (dynaCall) (stmtCnt==1, 0 bytes)
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+struct gui.vesa.VESAModeInfoStruct extends java.lang.STRUCT (may be reduced to package private) 
+clssRelocTableEntries: 0, clssScalarTableSize: 0
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 0, instScalarTableSize: 44, instIndirScalarTableSize: 0
+- added vars:
+        unres/inv.: short ATTR_SUPPORTED (skip candidate)
+          cnst-c/0: short ATTR_GRAPHICAL (may be reduced to package private)
+          cnst-c/0: short ATTR_LINFRMBUF (may be reduced to package private)
+        unres/inv.: short ATTR_DOUBLESCAN (skip candidate)
+        unres/inv.: short ATTR_INTERLACED (skip candidate)
+00000000->struct/2: short attributes (may be reduced to package private)
+00000012->struct/2: short xRes (may be reduced to package private)
+00000014->struct/2: short yRes (may be reduced to package private)
+00000019->struct/1: byte colDepth (may be reduced to package private)
+00000028->struct/4: int lfbAddress (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.vesa.VGA extends gui.vesa.GraphicsDriver (may be reduced to package private) at 00100190
+clssRelocTableEntries: 14, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 36, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int TEXTMODE_ADDRESS
+          cnst-c/0: int GRAPHICMODE_ADDRESS
+          cnst-c/0: int CRTCind
+          cnst-c/0: int CRTCdat
+0000000C->inst-s/4: int colorFG
+00000010->inst-s/4: int colorBG
+00000014->inst-s/4: int textCols
+00000018->inst-s/4: int textLines
+0000001C->inst-s/4: int cursorX
+00000020->inst-s/4: int cursorY
+- added statically allocated objects:
+- methods:
+no entry->001066B0: #constr# VGA() (may be reduced to package private) (statCall) (stmtCnt==3, 24 bytes)
+FFFFFFCC->00000000: int getStartAddress() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->001066F0: void reInitText() (statCall) (stmtCnt==4, 34 bytes)
+FFFFFFDC->0010673C: void setTextMode() (dynaCall) (stmtCnt==3, 29 bytes)
+FFFFFFD8->00106784: void setGraphics320x200Mode() (dynaCall) (stmtCnt==2, 24 bytes)
+no entry->00000000: void setColor(int,int) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void putChar(int,int,char) (skip candidate) (statCall) (stmtCnt==6, 0 bytes)
+no entry->001067C4: void enableCursor(boolean) (may be reduced to private) (statCall) (stmtCnt==6, 80 bytes)
+no entry->00000000: void setCursor(int,int) (skip candidate) (statCall) (stmtCnt==10, 0 bytes)
+no entry->0010683C: void clearLine(int) (statCall) (stmtCnt==6, 116 bytes)
+no entry->00000000: void scroll() (skip candidate) (statCall) (stmtCnt==6, 0 bytes)
+no entry->00000000: void cls() (skip candidate) (statCall) (stmtCnt==3, 0 bytes)
+FFFFFFD4->001068D8: void setPixel(int,int,int) (dynaCall) (stmtCnt==1, 35 bytes)
+FFFFFFD0->00106924: void drawLine(int,int[]) (dynaCall) (stmtCnt==4, 80 bytes)
+- size of code for methods: 422 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.vesa.VESAGraphics extends gui.vesa.VGA at 001001D8
+clssRelocTableEntries: 14, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 4, instScalarTableSize: 36, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: gui.vesa.VESAMode modes (may be reduced to private)
+FFFFFFF0->inst-r/1: gui.vesa.VESAMode curMode (may be reduced to private)
+          cnst-c/0: int KM_SCRATCH
+          cnst-c/0: gui.vesa.VESAControllerInfoStruct contrInfo (const init obj at 0x0009F000)
+          cnst-c/0: gui.vesa.VESAModeInfoStruct modeInfo (const init obj at 0x0009F000)
+- added statically allocated objects:
+          skipped : false
+          skipped : true 
+          skipped :  Graphical: 
+          skipped :  colDepth: 
+          skipped :  yRES: 
+          skipped : xRES: 
+          0009F000: const-ref
+          0009F000: const-ref
+- methods:
+no entry->0010699C: gui.vesa.VESAGraphics detectDevice() (statCall) (stmtCnt==42, 513 bytes)
+FFFFFFDC->00106BC8: void setTextMode() (statCall) (stmtCnt==2, 15 bytes)
+FFFFFFD8->00106C00: void setGraphics320x200Mode() (statCall) (stmtCnt==2, 15 bytes)
+no entry->00000000: void printModi() (skip candidate) (statCall) (stmtCnt==15, 0 bytes)
+FFFFFFC8->00106C38: boolean setMode(int,int,int,boolean) (statCall) (stmtCnt==13, 134 bytes)
+no entry->00000000: int getStartAddr() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFD4->00106CE8: void setPixel(int,int,int) (statCall) (stmtCnt==18, 325 bytes)
+no entry->00106E58: int getPixel(int,int) (statCall) (stmtCnt==7, 222 bytes)
+FFFFFFD0->00106F60: void drawLine(int,int[]) (statCall) (stmtCnt==64, 336 bytes)
+no entry->00000000: void clearScreen() (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+- size of code for methods: 1560 bytes
+- added imports:
+- added interface-maps:
+
+----------
+struct gui.vesa.VESAControllerInfoStruct extends java.lang.STRUCT 
+clssRelocTableEntries: 0, clssScalarTableSize: 0
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 0, instScalarTableSize: 18, instIndirScalarTableSize: 0
+- added vars:
+00000000->struct/4: int id (may be reduced to package private)
+00000004->struct/1: byte versionDecimal (skip candidate)
+00000005->struct/1: byte version (may be reduced to package private)
+0000000E->struct/2: short videoModePtrOff (may be reduced to package private)
+00000010->struct/2: short videoModePtrSeg (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.vesa.VESAMode (may be reduced to package private) at 00100208
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 3, instScalarTableSize: 36, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: gui.vesa.VESAMode nextMode (may be reduced to package private)
+0000000C->inst-s/1: boolean graphical
+00000010->inst-s/4: int modeNr (may be reduced to package private)
+00000014->inst-s/4: int lfbAddress (may be reduced to package private)
+00000018->inst-s/4: int xRes (may be reduced to package private)
+0000001C->inst-s/4: int yRes (may be reduced to package private)
+00000020->inst-s/4: int colDepth (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.Font at 0010023C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int FONT_HEIGHT
+          cnst-c/0: int FONT_WIDTH
+          cnst-c/0: int SPACE_WIDTH
+00100218->clss-r/1: int[][] FONT (may be reduced to private)
+- added statically allocated objects:
+          001010B4: const-array
+          001011F8: const-array
+          0010133C: const-array
+          00101480: const-array
+          001015C4: const-array
+          00101708: const-array
+          0010184C: const-array
+          00101990: const-array
+          00101AD4: const-array
+          00101C18: const-array
+          00101D5C: const-array
+          00101EA0: const-array
+          00101FE4: const-array
+          00102128: const-array
+          0010226C: const-array
+          001023B0: const-array
+          001024F4: const-array
+          00102638: const-array
+          0010277C: const-array
+          001028C0: const-array
+          00102A04: const-array
+          00102B48: const-array
+          00102C8C: const-array
+          00102DD0: const-array
+          00102F14: const-array
+          00103058: const-array
+          0010319C: const-array
+          001032E0: const-array
+          00103424: const-array
+          00103580: const-array
+          001036C4: const-array
+          00103808: const-array
+          0010394C: const-array
+          00103A90: const-array
+          00103BD4: const-array
+          00103D18: const-array
+          00103E5C: const-array
+          00103FA0: const-array
+          001040E4: const-array
+          00104498: const-array
+- methods:
+no entry->00000000: void print(java.lang.String) (skip candidate) (statCall) (stmtCnt==24, 0 bytes)
+no entry->001070D8: void printIntToArray(int,int[],int,int,int,int) (statCall) (stmtCnt==17, 378 bytes)
+no entry->0010727C: void printToArray(java.lang.String,int[],int,int,int,int) (statCall) (stmtCnt==25, 729 bytes)
+no entry->00107580: void printToArray(char[],int[],int,int,int,int) (statCall) (stmtCnt==25, 528 bytes)
+- size of code for methods: 1635 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.DecimateMinusButtonAction extends gui.actions.Action at 001002A4
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->001077E8: void execute() (statCall) (stmtCnt==4, 72 bytes)
+- size of code for methods: 72 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.ColorScaleSelectAction extends gui.actions.Action at 001002D8
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->00107858: void execute() (statCall) (stmtCnt==3, 58 bytes)
+- size of code for methods: 58 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.IterationsMinusButtonAction extends gui.actions.Action at 0010030C
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->001078BC: void execute() (statCall) (stmtCnt==4, 72 bytes)
+- size of code for methods: 72 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.IterationsPlusButtonAction extends gui.actions.Action at 00100340
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->0010792C: void execute() (statCall) (stmtCnt==4, 72 bytes)
+- size of code for methods: 72 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.Action (may be reduced to package private) at 00100270
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->001077B8: void execute() (dynaCall) (stmtCnt==0, 5 bytes)
+- size of code for methods: 5 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.ZoomSpeedSelectAction extends gui.actions.Action at 00100374
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->0010799C: void execute() (statCall) (stmtCnt==2, 39 bytes)
+- size of code for methods: 39 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.FractalSelectAction extends gui.actions.Action at 001003A8
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->001079EC: void execute() (statCall) (stmtCnt==5, 82 bytes)
+- size of code for methods: 82 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.actions.DecimatePlusButtonAction extends gui.actions.Action at 001003DC
+clssRelocTableEntries: 9, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->00107A68: void execute() (statCall) (stmtCnt==4, 72 bytes)
+- size of code for methods: 72 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.Slider extends gui.elements.GUIElement at 001004A4
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 13, instScalarTableSize: 165, instIndirScalarTableSize: 0
+- added vars:
+00000038->inst-s/4: int x_ul
+0000003C->inst-s/4: int y_ul
+00000040->inst-s/4: int x_lr
+00000044->inst-s/4: int y_lr
+00000048->inst-s/4: int knob_ul_x
+0000004C->inst-s/4: int knob_ul_y
+00000050->inst-s/4: int slider_width
+00000054->inst-s/4: int slider_height
+00000058->inst-s/4: int box_width
+0000005C->inst-s/4: int box_height
+00000060->inst-s/4: int slider_ul_x
+00000064->inst-s/4: int slider_ul_y
+00000068->inst-s/4: int slider_lr_x
+0000006C->inst-s/4: int slider_lr_y
+00000070->inst-s/4: int padding
+00000074->inst-s/4: int min_value
+00000078->inst-s/4: int max_value
+0000007C->inst-s/4: int default_value
+FFFFFFE0->inst-r/1: int[] image
+FFFFFFDC->inst-r/1: int[] knob
+00000080->inst-s/4: int range
+00000084->inst-s/4: int min_string_length
+00000088->inst-s/4: int max_string_length
+0000008C->inst-s/4: int min_string_width
+00000090->inst-s/4: int max_string_width
+00000094->inst-s/4: int min_label_ul_x
+00000098->inst-s/4: int min_label_ul_y
+0000009C->inst-s/4: int max_label_ul_x
+000000A0->inst-s/4: int max_label_ul_y
+000000A4->inst-s/1: boolean clicked
+FFFFFFD8->inst-r/1: gui.actions.Action on_hover_action
+FFFFFFD4->inst-r/1: gui.actions.Action on_click_action
+FFFFFFD0->inst-r/1: gui.actions.Action on_drag_action
+FFFFFFCC->inst-r/1: gui.actions.Action on_untouched_action
+- added statically allocated objects:
+- methods:
+no entry->00107B28: #constr# Slider(int,int,int,int,int,int) (statCall) (stmtCnt==48, 896 bytes)
+FFFFFFDC->00107ED0: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->00107F00: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->00107F30: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->00107F60: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC8->00000000: void setClickAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC4->00107F90: void setDragAction(gui.actions.Action) (statCall) (stmtCnt==1, 13 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFBC->00107FC8: void onHover(int,int) (statCall) (stmtCnt==1, 14 bytes)
+FFFFFFB8->00108000: boolean onClick(int,int) (statCall) (stmtCnt==2, 17 bytes)
+FFFFFFB4->0010803C: void onDrag(int,int,int,int) (statCall) (stmtCnt==10, 186 bytes)
+FFFFFFB0->00108120: void onUntouched(int,int) (statCall) (stmtCnt==1, 12 bytes)
+FFFFFFAC->00108154: void display() (statCall) (stmtCnt==5, 125 bytes)
+no entry->001081FC: int getValue() (statCall) (stmtCnt==2, 90 bytes)
+no entry->00108280: void drawSliderPart() (statCall) (stmtCnt==10, 217 bytes)
+- size of code for methods: 1602 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.DropDown extends gui.elements.GUIElement at 0010050C
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 0
+instRelocTableEntries: 14, instScalarTableSize: 107, instIndirScalarTableSize: 0
+- added vars:
+001004B4->clss-r/1: int[] ARROW
+00000038->inst-s/4: int width
+0000003C->inst-s/4: int height
+00000040->inst-s/4: int upper_left_x
+00000044->inst-s/4: int upper_left_y
+00000048->inst-s/4: int lower_right_x
+0000004C->inst-s/4: int lower_right_y
+00000050->inst-s/4: int padding
+FFFFFFE0->inst-r/1: gui.actions.Action on_hover_action
+FFFFFFDC->inst-r/1: gui.actions.Action on_click_action
+FFFFFFD8->inst-r/1: gui.actions.Action on_drag_action
+FFFFFFD4->inst-r/1: gui.actions.Action on_untouched_action
+FFFFFFD0->inst-r/1: int[] image
+FFFFFFCC->inst-r/1: java.lang.String[] entries
+FFFFFFC8->inst-r/1: int[] background
+00000054->inst-s/4: int text_field_width
+00000058->inst-s/4: int entry_height
+0000005C->inst-s/4: int select_block_height
+00000060->inst-s/4: int n_entries
+00000064->inst-s/4: int selected_entry
+00000068->inst-s/1: boolean expanded
+00000069->inst-s/1: boolean clicked
+0000006A->inst-s/1: boolean restore_background
+- added statically allocated objects:
+          001044BC: const-array
+- methods:
+no entry->00108384: #constr# DropDown(int,int,java.lang.String[],int) (statCall) (stmtCnt==67, 1275 bytes)
+FFFFFFAC->001088A8: void display() (statCall) (stmtCnt==14, 226 bytes)
+FFFFFFBC->001089B4: void onHover(int,int) (statCall) (stmtCnt==22, 368 bytes)
+FFFFFFB8->00108B4C: boolean onClick(int,int) (statCall) (stmtCnt==47, 771 bytes)
+FFFFFFB0->00108E78: void onUntouched(int,int) (statCall) (stmtCnt==10, 149 bytes)
+FFFFFFB4->00108F38: void onDrag(int,int,int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC8->00108F68: void setClickAction(gui.actions.Action) (statCall) (stmtCnt==1, 13 bytes)
+FFFFFFC4->00000000: void setDragAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00108FA0: void saveBackground() (statCall) (stmtCnt==5, 124 bytes)
+no entry->00109044: void restoreBackground() (statCall) (stmtCnt==5, 125 bytes)
+no entry->001090EC: int getSelectedEntry() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFDC->0010911C: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->0010914C: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->0010917C: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->001091AC: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+no entry->00000000: void enableRestoreBackground() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->001091DC: void disableRestoreBackground() (statCall) (stmtCnt==1, 9 bytes)
+- size of code for methods: 3107 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.Label extends gui.elements.GUIElement at 00100570
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 13, instScalarTableSize: 92, instIndirScalarTableSize: 0
+- added vars:
+00000038->inst-s/4: int width
+0000003C->inst-s/4: int height
+00000040->inst-s/4: int upper_left_x
+00000044->inst-s/4: int upper_left_y
+00000048->inst-s/4: int lower_right_x
+0000004C->inst-s/4: int lower_right_y
+00000050->inst-s/4: int label_background_color
+FFFFFFE0->inst-r/1: char[] text
+00000054->inst-s/4: int padding
+FFFFFFDC->inst-r/1: gui.actions.Action on_hover_action
+FFFFFFD8->inst-r/1: gui.actions.Action on_click_action
+FFFFFFD4->inst-r/1: gui.actions.Action on_drag_action
+FFFFFFD0->inst-r/1: gui.actions.Action on_untouched_action
+00000058->inst-s/4: int max_text_length
+FFFFFFCC->inst-r/1: int[] image
+- added statically allocated objects:
+- methods:
+no entry->00109210: #constr# Label(int,int,java.lang.String,int) (statCall) (stmtCnt==17, 291 bytes)
+no entry->0010935C: void setText(char[]) (statCall) (stmtCnt==10, 140 bytes)
+no entry->00000000: char[] getText() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFBC->00109410: void onHover(int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFB0->00109440: void onUntouched(int,int) (statCall) (stmtCnt==1, 12 bytes)
+FFFFFFB8->00109474: boolean onClick(int,int) (statCall) (stmtCnt==1, 12 bytes)
+FFFFFFB4->001094A8: void onDrag(int,int,int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC8->00000000: void setClickAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC4->00000000: void setDragAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFAC->001094D8: void display() (statCall) (stmtCnt==7, 175 bytes)
+FFFFFFDC->001095B0: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->001095E0: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->00109610: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->00109640: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+- size of code for methods: 676 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.Button extends gui.elements.GUIElement at 001005E4
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 4, statScalarTableSize: 0
+instRelocTableEntries: 13, instScalarTableSize: 100, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFE0->inst-r/1: java.lang.String label
+00000038->inst-s/4: int label_width
+0000003C->inst-s/4: int label_start_x
+00000040->inst-s/4: int label_start_y
+00000044->inst-s/4: int corner_radius
+00000048->inst-s/4: int width
+0000004C->inst-s/4: int height
+00000050->inst-s/4: int upper_left_x
+00000054->inst-s/4: int upper_left_y
+00000058->inst-s/4: int lower_right_x
+0000005C->inst-s/4: int lower_right_y
+00000060->inst-s/4: int padding
+FFFFFFDC->inst-r/1: gui.actions.Action on_hover_action
+FFFFFFD8->inst-r/1: gui.actions.Action on_click_action
+FFFFFFD4->inst-r/1: gui.actions.Action on_drag_action
+FFFFFFD0->inst-r/1: gui.actions.Action on_untouched_action
+FFFFFFCC->inst-r/1: int[] image
+0010058C->clss-r/1: int[] CORNER_UPPER_LEFT
+00100588->clss-r/1: int[] CORNER_UPPER_RIGHT
+00100584->clss-r/1: int[] CORNER_LOWER_LEFT
+00100580->clss-r/1: int[] CORNER_LOWER_RIGHT
+- added statically allocated objects:
+          00104720: const-array
+          001047A8: const-array
+          00104830: const-array
+          001048B8: const-array
+- methods:
+no entry->00109670: #constr# Button(int,int,java.lang.String) (statCall) (stmtCnt==54, 1262 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC8->00109B88: void setClickAction(gui.actions.Action) (statCall) (stmtCnt==1, 13 bytes)
+FFFFFFC4->00000000: void setDragAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFBC->00109BC0: void onHover(int,int) (statCall) (stmtCnt==8, 137 bytes)
+FFFFFFB0->00109C74: void onUntouched(int,int) (statCall) (stmtCnt==8, 137 bytes)
+FFFFFFB8->00109D28: boolean onClick(int,int) (statCall) (stmtCnt==4, 39 bytes)
+FFFFFFB4->00109D78: void onDrag(int,int,int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFAC->00109DA8: void display() (statCall) (stmtCnt==7, 175 bytes)
+FFFFFFDC->00109E80: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->00109EB0: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->00109EE0: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->00109F10: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+- size of code for methods: 1802 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.GUIElement (may be reduced to package private) at 00100440
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 7, instScalarTableSize: 56, instIndirScalarTableSize: 0
+- added vars:
+0000000C->inst-s/4: int background_color (may be reduced to package private)
+00000010->inst-s/4: int hover_color (may be reduced to package private)
+00000014->inst-s/4: int margin_color (may be reduced to package private)
+00000018->inst-s/4: int label_color (may be reduced to package private)
+0000001C->inst-s/4: int transparent (may be reduced to package private)
+00000020->inst-s/4: int width (skip candidate)
+00000024->inst-s/4: int height (skip candidate)
+00000028->inst-s/4: int upper_left_x (skip candidate)
+0000002C->inst-s/4: int upper_left_y (skip candidate)
+00000030->inst-s/4: int lower_right_x (skip candidate)
+00000034->inst-s/4: int lower_right_y (skip candidate)
+FFFFFFF4->inst-r/1: gui.actions.Action on_hover_action (skip candidate)
+FFFFFFF0->inst-r/1: gui.actions.Action on_click_action (skip candidate)
+FFFFFFEC->inst-r/1: gui.actions.Action on_drag_action (skip candidate)
+FFFFFFE8->inst-r/1: gui.actions.Action on_untouched_action (skip candidate)
+FFFFFFE4->inst-r/1: int[] image (skip candidate)
+- added statically allocated objects:
+- methods:
+no entry->00107AD8: #constr# GUIElement() (may be reduced to package private) (statCall) (stmtCnt==0, 40 bytes)
+FFFFFFDC  abstract: int getUpperLeftX() (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD8  abstract: int getUpperLeftY() (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD4  abstract: int getLowerRightX() (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD0  abstract: int getLowerRightY() (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFCC  abstract: void setHoverAction(gui.actions.Action) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFC8  abstract: void setClickAction(gui.actions.Action) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFC4  abstract: void setDragAction(gui.actions.Action) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFC0  abstract: void setUntouchedAction(gui.actions.Action) (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFBC  abstract: void onHover(int,int) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFB8  abstract: boolean onClick(int,int) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFB4  abstract: void onDrag(int,int,int,int) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFB0  abstract: void onUntouched(int,int) (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFAC  abstract: void display() (may be reduced to protected) (dynaCall) (stmtCnt==0, 0 bytes)
+- size of code for methods: 40 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.GUIContainer extends gui.elements.GUIElement at 00100648
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 8, instScalarTableSize: 85, instIndirScalarTableSize: 0
+- added vars:
+00000038->inst-s/4: int width
+0000003C->inst-s/4: int height
+00000040->inst-s/4: int upper_left_x
+00000044->inst-s/4: int upper_left_y
+00000048->inst-s/4: int lower_right_x
+0000004C->inst-s/4: int lower_right_y
+00000050->inst-s/4: int color
+FFFFFFE0->inst-r/1: int[] image
+00000054->inst-s/1: boolean rerender
+- added statically allocated objects:
+- methods:
+no entry->00109F40: #constr# GUIContainer(int,int,int,int,int) (statCall) (stmtCnt==13, 172 bytes)
+FFFFFFAC->0010A014: void display() (statCall) (stmtCnt==5, 125 bytes)
+FFFFFFDC->0010A0BC: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->0010A0EC: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->0010A11C: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->0010A14C: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==0, 0 bytes)
+FFFFFFC8->00000000: void setClickAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==0, 0 bytes)
+FFFFFFC4->00000000: void setDragAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==0, 0 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==0, 0 bytes)
+FFFFFFBC->0010A17C: void onHover(int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFB8->0010A1AC: boolean onClick(int,int) (statCall) (stmtCnt==1, 12 bytes)
+FFFFFFB4->0010A1E0: void onDrag(int,int,int,int) (statCall) (stmtCnt==0, 7 bytes)
+FFFFFFB0->0010A210: void onUntouched(int,int) (statCall) (stmtCnt==3, 23 bytes)
+no entry->0010A250: void enableRerendering() (statCall) (stmtCnt==1, 9 bytes)
+no entry->00000000: void disableRerendering() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+- size of code for methods: 387 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.elements.ColorScalePicker extends gui.elements.GUIElement at 001006B0
+clssRelocTableEntries: 21, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 0
+instRelocTableEntries: 13, instScalarTableSize: 111, instIndirScalarTableSize: 0
+- added vars:
+00100658->clss-r/1: int[] ARROW
+00000038->inst-s/4: int width
+0000003C->inst-s/4: int height
+00000040->inst-s/4: int upper_left_x
+00000044->inst-s/4: int upper_left_y
+00000048->inst-s/4: int lower_right_x
+0000004C->inst-s/4: int lower_right_y
+00000050->inst-s/4: int padding
+FFFFFFE0->inst-r/1: gui.actions.Action on_hover_action
+FFFFFFDC->inst-r/1: gui.actions.Action on_click_action
+FFFFFFD8->inst-r/1: gui.actions.Action on_drag_action
+FFFFFFD4->inst-r/1: gui.actions.Action on_untouched_action
+FFFFFFD0->inst-r/1: int[] image
+FFFFFFCC->inst-r/1: int[] background
+00000054->inst-s/4: int color_scale_length
+00000058->inst-s/4: int color_scale_height
+0000005C->inst-s/4: int entry_height
+00000060->inst-s/4: int select_block_height
+00000064->inst-s/4: int n_entries
+00000068->inst-s/4: int selected_entry
+0000006C->inst-s/1: boolean expanded
+0000006D->inst-s/1: boolean clicked
+0000006E->inst-s/1: boolean restore_background
+- added statically allocated objects:
+          00104940: const-array
+- methods:
+no entry->0010A284: #constr# ColorScalePicker(int,int,int) (statCall) (stmtCnt==139, 3267 bytes)
+FFFFFFAC->0010AF70: void display() (statCall) (stmtCnt==14, 226 bytes)
+FFFFFFCC->00000000: void setHoverAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC8->0010B07C: void setClickAction(gui.actions.Action) (statCall) (stmtCnt==1, 13 bytes)
+FFFFFFC4->00000000: void setDragAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFC0->00000000: void setUntouchedAction(gui.actions.Action) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+FFFFFFBC->0010B0B4: void onHover(int,int) (statCall) (stmtCnt==22, 368 bytes)
+FFFFFFB8->0010B24C: boolean onClick(int,int) (statCall) (stmtCnt==73, 1325 bytes)
+FFFFFFB0->0010B7A4: void onUntouched(int,int) (statCall) (stmtCnt==14, 176 bytes)
+FFFFFFB4->0010B87C: void onDrag(int,int,int,int) (statCall) (stmtCnt==0, 7 bytes)
+no entry->0010B8AC: void saveBackground() (statCall) (stmtCnt==5, 124 bytes)
+no entry->0010B950: void restoreBackground() (statCall) (stmtCnt==5, 125 bytes)
+no entry->0010B9F8: int getSelectedEntry() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFDC->0010BA28: int getUpperLeftX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD8->0010BA58: int getUpperLeftY() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD4->0010BA88: int getLowerRightX() (statCall) (stmtCnt==1, 8 bytes)
+FFFFFFD0->0010BAB8: int getLowerRightY() (statCall) (stmtCnt==1, 8 bytes)
+- size of code for methods: 5671 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.EventTypes at 001006E0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int HOVER
+          cnst-c/0: int CLICK
+          cnst-c/0: int DRAG
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class gui.GUIEventHandler at 00100714
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 8
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+001006F0->clss-r/1: gui.elements.GUIElement[] elements
+00100724->clss-s/4: int elements_arr_length
+00100728->clss-s/4: int n_elements
+- added statically allocated objects:
+- methods:
+no entry->0010BAE8: void init() (statCall) (stmtCnt==1, 33 bytes)
+no entry->0010BB34: void addGUIElement(gui.elements.GUIElement) (statCall) (stmtCnt==1, 53 bytes)
+no entry->0010BB94: boolean checkAndTrigger(int,int,int,int,int) (statCall) (stmtCnt==20, 622 bytes)
+- size of code for methods: 708 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class java.lang.Object (may be reduced to protected) at 00100070
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFFC->inst-r/1: rte.SClassDesc _r_type
+FFFFFFF8->inst-r/1: java.lang.Object _r_next
+00000000->inst-s/4: int _r_relocEntries
+00000004->inst-s/4: int _r_scalarSize
+00000008->inst-s/4: int _r_gcMarked
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class java.lang.String at 0010074C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 3, instScalarTableSize: 16, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: char[] value
+0000000C->inst-s/4: int count
+- added statically allocated objects:
+- methods:
+no entry->0010BE2C: int length() (statCall) (stmtCnt==1, 8 bytes)
+no entry->0010BE5C: char charAt(int) (statCall) (stmtCnt==1, 27 bytes)
+- size of code for methods: 35 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.interrupt.Interrupt at 0010077C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int MASTER
+          cnst-c/0: int SLAVE
+          cnst-c/0: int IDT_START
+- added statically allocated objects:
+- methods:
+no entry->0010BEA0: int getIsrAddress(int) (statCall) (stmtCnt==1, 26 bytes)
+no entry->0010BEE4: void createIdtEntry(int,int) (statCall) (stmtCnt==10, 142 bytes)
+no entry->0010BF9C: void setIDTR() (may be reduced to private) (statCall) (stmtCnt==3, 29 bytes)
+no entry->0010BFE4: void initIDT() (statCall) (stmtCnt==7, 80 bytes)
+no entry->0010C05C: void initPIC() (may be reduced to private) (statCall) (stmtCnt==2, 30 bytes)
+no entry->0010C0A4: void programmChip(int,int,int) (statCall) (stmtCnt==4, 69 bytes)
+no entry->0010C114: void confirmInterrupt(boolean) (may be reduced to package private) (statCall) (stmtCnt==3, 46 bytes)
+no entry->0010C16C: void enableInterrupts() (may be reduced to private) (statCall) (stmtCnt==2, 11 bytes)
+no entry->00000000: void disableInterrupts() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+- size of code for methods: 433 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.interrupt.InterruptHandler at 001007C0
+clssRelocTableEntries: 13, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->0010C1A0: void InterruptHandler_03() (statCall) (stmtCnt==4, 22 bytes)
+FFFFFFD8->0010C1E0: void InterruptHandler_0E(int) (statCall) (stmtCnt==2, 21 bytes)
+FFFFFFD4->0010C220: void InterruptHandler_20() (statCall) (stmtCnt==1, 55 bytes)
+FFFFFFD0->0010C280: void InterruptHandler_21() (statCall) (stmtCnt==7, 99 bytes)
+FFFFFFCC->0010C30C: void InterruptHandler_2C() (statCall) (stmtCnt==2, 73 bytes)
+- size of code for methods: 270 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.memory.MemoryMap at 001007F0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 21
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100800->clss-s/8: long base
+00100808->clss-s/8: long len
+00100810->clss-s/4: int type
+00100814->clss-s/1: boolean has_next_map
+- added statically allocated objects:
+          skipped : RESERVED
+
+          skipped : RESERVED
+
+          skipped : AVAILABLE
+
+          skipped :  -- 
+          skipped :  -- Length: 
+          skipped : Base address: 0x
+- methods:
+no entry->0010C380: int getSystemMemoryMap(int) (statCall) (stmtCnt==11, 161 bytes)
+no entry->00000000: void printMemoryMap() (skip candidate) (statCall) (stmtCnt==12, 0 bytes)
+- size of code for methods: 161 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.memory.GarbageCollector at 00100838
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+no entry->0010C44C: void markAndSweep() (statCall) (stmtCnt==25, 200 bytes)
+no entry->0010C53C: void visitObject(java.lang.Object) (statCall) (stmtCnt==10, 103 bytes)
+- size of code for methods: 303 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.memory.MemoryTypes at 00100868
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int MEMORY_AVAILABLE
+          cnst-c/0: int MEMORY_RESERVED (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.memory.VirtualMemory at 00100898
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+no entry->0010C5CC: int getCR2() (statCall) (stmtCnt==5, 17 bytes)
+no entry->0010C608: void init() (statCall) (stmtCnt==24, 196 bytes)
+- size of code for methods: 213 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.memory.EmptyObject at 001008C8
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.Kernel at 00100904
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 3, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+001008E0->clss-r/1: gui.vesa.VESAGraphics vesa
+001008DC->clss-r/1: programs.Cursor cursor
+001008D8->clss-r/1: programs.FractalZoomer.FractalZoomer fractal_zoomer (may be reduced to private)
+- added statically allocated objects:
+- methods:
+no entry->0010C6F4: void main() (statCall) (stmtCnt==17, 251 bytes)
+- size of code for methods: 251 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.pci.PCI (may be reduced to package private) at 00100934
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int OLD_DEVICE (may be reduced to package private)
+          cnst-c/0: int MASS_STORAGE (may be reduced to package private)
+          cnst-c/0: int NETWORK_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int DISPLAY_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int MULTIMEDIA_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int MEMORY_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int BRIDGE (may be reduced to package private)
+          cnst-c/0: int COMMUNICATION_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int SYSTEM_PERIPHERY (may be reduced to package private)
+          cnst-c/0: int INPUT_DEVICE (may be reduced to package private)
+          cnst-c/0: int DOCKING_STATION (may be reduced to package private)
+          cnst-c/0: int PROCESSOR_UNIT (may be reduced to package private)
+          cnst-c/0: int SERIAL_BUS (may be reduced to package private)
+          cnst-c/0: int WIRELESS_COM_DEVICE (may be reduced to package private)
+          cnst-c/0: int INTELLIGENT_CONTROLLER (may be reduced to package private)
+          cnst-c/0: int SATELLITE_COMMUNICATION (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+no entry->00000000: void scanPCI() (skip candidate) (statCall) (stmtCnt==45, 0 bytes)
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.pci.PCI_Device (may be reduced to package private) at 00100964
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 60
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100974->clss-s/4: int bus (may be reduced to package private)
+00100978->clss-s/4: int device (may be reduced to package private)
+0010097C->clss-s/4: int function (may be reduced to package private)
+00100980->clss-s/4: int device_id (may be reduced to package private)
+00100984->clss-s/4: int vendor_id (may be reduced to package private)
+00100988->clss-s/4: int status (may be reduced to package private)
+0010098C->clss-s/4: int command (may be reduced to package private)
+00100990->clss-s/4: int baseclass (may be reduced to package private)
+00100994->clss-s/4: int subclass (may be reduced to package private)
+00100998->clss-s/4: int intf (may be reduced to package private)
+0010099C->clss-s/4: int revision (may be reduced to package private)
+001009A0->clss-s/4: int bist (may be reduced to package private)
+001009A4->clss-s/4: int header (may be reduced to package private)
+001009A8->clss-s/4: int latency (may be reduced to package private)
+001009AC->clss-s/4: int clg (may be reduced to package private)
+- added statically allocated objects:
+          00104BA4:  - 
+          00104BEC: Satellite Communication (0x0F) - 
+          00104C70: Intelligent Controller (0x0E) - 
+          00104CF0: Wireless Communication Device (0x0D) - 
+          00104D80: Serial Bus (0x0C) - 
+          00104DE8: Processor Unit (0x0B) - 
+          00104E58: Docking Station (0x0A) - 
+          00104ECC: Input Device (0x09) - 
+          00104F38: System Periphery (0x08) - 
+          00104FAC: Communication Controller (0x07) - 
+          00105030: Bridge (0x06) - 
+          00105090: Memory Controller (0x05) - 
+          00105108: Multimedia Controller (0x04) - 
+          00105188: Display Controller (0x03) - 
+          00105200: Network Controller (0x02) - 
+          00105278: Mass Storage (0x01) - 
+          001052E4: Old Device (0x00) - 
+- methods:
+no entry->0010C818: void printPciDeviceDescription() (may be reduced to package private) (statCall) (stmtCnt==45, 506 bytes)
+- size of code for methods: 506 bytes
+- added imports:
+- added interface-maps:
+
+----------
+struct kernel.BIOS.BIOSRegs extends java.lang.STRUCT 
+clssRelocTableEntries: 0, clssScalarTableSize: 0
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 0, instScalarTableSize: 40, instIndirScalarTableSize: 0
+- added vars:
+00000000->struct/2: short DS (skip candidate)
+00000002->struct/2: short ES
+00000004->struct/2: short FS (skip candidate)
+00000006->struct/2: short FLAGS (skip candidate)
+00000008->struct/4: int EDI
+0000000C->struct/4: int ESI (skip candidate)
+00000010->struct/4: int EBP (skip candidate)
+00000014->struct/4: int ESP (skip candidate)
+00000018->struct/4: int EBX
+0000001C->struct/4: int EDX
+00000020->struct/4: int ECX
+00000024->struct/4: int EAX
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.BIOS at 001009D0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 1
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int BIOS_MEMORY
+          cnst-c/0: int BIOS_STKEND
+          cnst-c/0: int BIOS_STKBSE
+          cnst-c/0: int BIOS_MEMORY_MAP_START
+          cnst-c/0: kernel.BIOSRegs regs (const init obj at 0x00060FD8)
+        unres/inv.: short F_CARRY (skip candidate)
+        unres/inv.: short F_PARITY (skip candidate)
+        unres/inv.: short F_AUX (skip candidate)
+        unres/inv.: short F_ZERO (skip candidate)
+        unres/inv.: short F_SIGN (skip candidate)
+        unres/inv.: short F_TRAP (skip candidate)
+        unres/inv.: short F_INT (skip candidate)
+        unres/inv.: short F_DIR (skip candidate)
+        unres/inv.: short F_OVER (skip candidate)
+001009E0->clss-s/1: boolean initDone
+- added statically allocated objects:
+          00060FD8: const-ref
+- methods:
+no entry->0010CA3C: void rint(int) (statCall) (stmtCnt==122, 1019 bytes)
+no entry->00000000: void switchToTextMode() (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void switchToGraphicMode() (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+- size of code for methods: 1019 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.Scheduler at 00100A08
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 18
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+001009E4->clss-r/1: programs.Program[] programs
+00100A18->clss-s/4: int programs_arr_idx (skip candidate)
+00100A1C->clss-s/4: int N_MAX_PROGRAMS
+00100A20->clss-s/4: int ebp
+00100A24->clss-s/4: int esp
+00100A28->clss-s/1: boolean scheduler_running (may be reduced to private)
+00100A29->clss-s/1: boolean memory_allocated
+- added statically allocated objects:
+          0010534C: KILLING ALL PROGRAMS
+- methods:
+no entry->0010CE60: void init() (may be reduced to package private) (statCall) (stmtCnt==11, 123 bytes)
+no entry->0010CF04: void addProgram(programs.Program) (may be reduced to package private) (statCall) (stmtCnt==12, 164 bytes)
+no entry->0010CFD0: void removeProgram(int) (may be reduced to private) (statCall) (stmtCnt==3, 59 bytes)
+no entry->0010D034: void killPrograms() (statCall) (stmtCnt==9, 67 bytes)
+no entry->0010D0A0: void notifyPrograms(boolean,byte,byte,byte) (statCall) (stmtCnt==5, 116 bytes)
+- size of code for methods: 529 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.keyboard.KeyboardProcessor at 00100A4C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 6
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100A5C->clss-s/1: boolean capital
+00100A5D->clss-s/1: boolean shift_pressed
+00100A5E->clss-s/1: boolean ctrl_pressed
+00100A5F->clss-s/1: boolean esc_pressed
+00100A60->clss-s/1: byte recent_byte (skip candidate)
+00100A61->clss-s/1: boolean extended
+- added statically allocated objects:
+- methods:
+no entry->0010D13C: void processNextByte(byte) (statCall) (stmtCnt==74, 730 bytes)
+- size of code for methods: 730 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.keyboard.KeyboardLayouts (may be reduced to package private) at 00100A88
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 8
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100A98->clss-s/4: int LOWER (may be reduced to package private)
+00100A9C->clss-s/4: int UPPER (may be reduced to package private)
+00100A64->clss-r/1: char[][] SCANCODES_DE (may be reduced to package private)
+- added statically allocated objects:
+          001053B4: const-array
+          00105488: const-array
+          0010557C: const-array
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.keyboard.ControlKeys at 00100AC0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: byte LEFT_ARROW (may be reduced to package private)
+          cnst-c/0: byte RIGHT_ARROW (may be reduced to package private)
+          cnst-c/0: byte UP_ARROW (may be reduced to package private)
+          cnst-c/0: byte DOWN_ARROW (may be reduced to package private)
+          cnst-c/0: byte CAPS_LOCK (may be reduced to package private)
+          cnst-c/0: byte SHIFT_LEFT (may be reduced to package private)
+          cnst-c/0: byte SHIFT_RIGHT (may be reduced to package private)
+          cnst-c/0: byte ENTER (may be reduced to package private)
+          cnst-c/0: byte DELETE (may be reduced to package private)
+          cnst-c/0: byte CTRL (may be reduced to package private)
+          cnst-c/0: byte ESC (may be reduced to package private)
+          cnst-c/0: byte F10
+          cnst-c/0: byte CHAR_ENTER
+          cnst-c/0: byte CHAR_DELETE
+          cnst-c/0: byte CHAR_ARROW_UP
+          cnst-c/0: byte CHAR_ARROW_DOWN
+          cnst-c/0: byte CHAR_ARROW_LEFT
+          cnst-c/0: byte CHAR_ARROW_RIGHT
+        unres/inv.: byte CHAR_CTRL_SHIFT_ESC (skip candidate)
+          cnst-c/0: byte CHAR_CTRL_I
+          cnst-c/0: byte CHAR_CTRL_O
+          cnst-c/0: byte CHAR_CTRL_ARROW_LEFT
+          cnst-c/0: byte CHAR_CTRL_ARROW_RIGHT
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.VGATextColors at 00100AF0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int BLACK
+          cnst-c/0: int BLUE
+        unres/inv.: int GREEN (skip candidate)
+        unres/inv.: int TURQUOISE (skip candidate)
+        unres/inv.: int RED (skip candidate)
+        unres/inv.: int VIOLET (skip candidate)
+        unres/inv.: int BROWN (skip candidate)
+          cnst-c/0: int GREY
+        unres/inv.: int BG_BLACK (skip candidate)
+          cnst-c/0: int BG_BLUE
+        unres/inv.: int BG_GREEN (skip candidate)
+        unres/inv.: int BG_TURQUOISE (skip candidate)
+        unres/inv.: int BG_RED (skip candidate)
+        unres/inv.: int BG_VIOLET (skip candidate)
+        unres/inv.: int BG_BROWN (skip candidate)
+        unres/inv.: int BG_GREY (skip candidate)
+        unres/inv.: int BRIGHT (skip candidate)
+        unres/inv.: int FLASH (skip candidate)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.Graphics at 00100B20
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 18
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100B30->clss-s/4: int screen_width
+00100B34->clss-s/4: int screen_height
+00100B38->clss-s/4: int n_pixels
+00100B3C->clss-s/4: int GRAPHICS_ADDRESS_START
+00100B40->clss-s/1: byte background_color
+00100B41->clss-s/1: byte foreground_color
+- added statically allocated objects:
+- methods:
+no entry->0010D440: void setPixel(int,int,byte) (may be reduced to private) (statCall) (stmtCnt==5, 87 bytes)
+no entry->00000000: void resetPixel(int,int) (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+no entry->00000000: void clearScreen() (skip candidate) (statCall) (stmtCnt==3, 0 bytes)
+no entry->00000000: void setBackgroundColor(byte) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->0010D4C0: void drawLine(int,int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==54, 439 bytes)
+no entry->0010D6A0: void drawUnfilledBlock(int,int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==11, 153 bytes)
+no entry->0010D764: void drawFilledBlock(int,int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==8, 99 bytes)
+no entry->0010D7F0: void drawFilledTriangle(int,int,int,int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==61, 818 bytes)
+no entry->0010DB4C: void drawUnfilledTriangle(int,int,int,int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==3, 85 bytes)
+no entry->0010DBCC: void drawUnfilledCircle(int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==9, 293 bytes)
+no entry->0010DD1C: void drawFilledCircle(int,int,int,byte) (may be reduced to private) (statCall) (stmtCnt==8, 187 bytes)
+no entry->00000000: void drawLine(int,int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawUnfilledBlock(int,int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawFilledBlock(int,int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawFilledTriangle(int,int,int,int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawUnfilledTriangle(int,int,int,int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawUnfilledCircle(int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void drawFilledCircle(int,int,int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+- size of code for methods: 2161 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.Console at 00100B64
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 40
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100B74->clss-s/4: int vidMem
+00100B78->clss-s/1: byte color
+00100B7C->clss-s/4: int cursor_pos_x
+00100B80->clss-s/4: int cursor_pos_y
+00100B84->clss-s/4: int screen_width (may be reduced to private)
+00100B88->clss-s/4: int screen_height
+00100B8C->clss-s/4: int addr_start
+00100B90->clss-s/4: int addr_end
+00100B94->clss-s/4: int n_screen_bytes
+00100B98->clss-s/4: int n_pixels
+- added statically allocated objects:
+          skipped : false
+          skipped : true
+- methods:
+no entry->0010DE00: void initConsole(int,int,int,int) (statCall) (stmtCnt==9, 127 bytes)
+no entry->0010DEA8: void setColor(int,int) (statCall) (stmtCnt==1, 26 bytes)
+no entry->0010DEEC: void setCursor(int,int) (statCall) (stmtCnt==16, 222 bytes)
+no entry->00000000: void moveCursor(int,int) (skip candidate) (statCall) (stmtCnt==3, 0 bytes)
+no entry->0010DFF4: void moveCursorRight() (statCall) (stmtCnt==7, 131 bytes)
+no entry->0010E0A0: void moveCursorLeft() (statCall) (stmtCnt==7, 131 bytes)
+no entry->00000000: void moveCursorUp() (skip candidate) (statCall) (stmtCnt==7, 0 bytes)
+no entry->00000000: void moveCursorDown() (skip candidate) (statCall) (stmtCnt==7, 0 bytes)
+no entry->0010E14C: void clearConsole() (statCall) (stmtCnt==6, 77 bytes)
+no entry->0010E1C4: void print(java.lang.String) (statCall) (stmtCnt==3, 96 bytes)
+no entry->0010E24C: void print(char) (statCall) (stmtCnt==12, 176 bytes)
+no entry->0010E324: void println() (statCall) (stmtCnt==1, 21 bytes)
+no entry->00000000: void println(boolean) (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+no entry->0010E364: void print(long) (statCall) (stmtCnt==16, 625 bytes)
+no entry->0010E600: void print(double,int) (may be reduced to private) (statCall) (stmtCnt==11, 287 bytes)
+no entry->0010E748: void print(double) (statCall) (stmtCnt==1, 22 bytes)
+no entry->00000000: void println(char) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void println(long) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void println(double) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->0010E788: void println(java.lang.String) (statCall) (stmtCnt==2, 21 bytes)
+no entry->0010E7C8: void printHex(long) (statCall) (stmtCnt==18, 536 bytes)
+no entry->0010EA08: void printBinary(long) (may be reduced to private) (statCall) (stmtCnt==18, 492 bytes)
+no entry->00000000: void directPrintLong(long,int,int,int,int,int) (skip candidate) (statCall) (stmtCnt==20, 0 bytes)
+no entry->00000000: void directPrintChar(char,int,int,int) (skip candidate) (statCall) (stmtCnt==3, 0 bytes)
+no entry->0010EC1C: void directPrintString(java.lang.String,int,int,int) (statCall) (stmtCnt==8, 98 bytes)
+- size of code for methods: 3088 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.mouse.MouseProcessor at 00100BC0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 16
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100B9C->clss-r/1: byte[] mouse_input
+00100BD0->clss-s/4: int idx
+00100BD4->clss-s/1: boolean left_button_pressed
+00100BD5->clss-s/1: boolean right_button_pressed
+00100BD6->clss-s/1: boolean middle_button_pressed
+00100BD8->clss-s/8: double speed
+- added statically allocated objects:
+- methods:
+no entry->0010ECA8: void init(double) (statCall) (stmtCnt==10, 171 bytes)
+no entry->0010ED7C: void addInputByte(byte) (statCall) (stmtCnt==14, 360 bytes)
+- size of code for methods: 531 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.bluescreen.BluescreenStacktrace at 00100C00
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+          001055A0: -- NOT RESOLVABLE --
+          00105608:   
+          0010564C: EBP 
+          00105694: :    EIP 
+          001056E8:   
+          0010572C: Stacktrace:
+          00105784: 
+  EDI 
+          001057D4: 
+  ESI 
+          00105824: 
+  EBP 
+          00105874: 
+  ESP 
+          001058C4: 
+  EBX 
+          00105914: 
+  EDX 
+          00105964: 
+  ECX 
+          001059B4: 
+  EAX 
+          00105A04: Registers:
+          00105A58: BLUESCREEN
+- methods:
+no entry->0010EF0C: void show(int) (statCall) (stmtCnt==51, 543 bytes)
+- size of code for methods: 543 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class kernel.io.bluescreen.BluescreenPagefault at 00100C30
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+          00105AAC: CR2:        
+          00105B04: Error code: 
+          00105B5C: (read)
+          00105BA8: (write)
+          00105BF8: Writing not allowed 
+          00105C60: Page not available 
+          00105CC8: PAGE FAULT - 
+- methods:
+no entry->0010F154: void show(int) (statCall) (stmtCnt==19, 159 bytes)
+- size of code for methods: 159 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SMthdBlock at 00100C60
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 6, instScalarTableSize: 16, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: java.lang.String namePar
+FFFFFFF0->inst-r/1: rte.SMthdBlock nextMthd
+0000000C->inst-s/4: int modifier (skip candidate)
+FFFFFFEC->inst-r/1: int[] lineInCodeOffset (skip candidate)
+FFFFFFE8->inst-r/1: rte.SIntfDesc owner (skip candidate)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SClassDesc at 00100040
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 8, instScalarTableSize: 16, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: rte.SClassDesc parent (may be reduced to package private)
+FFFFFFF0->inst-r/1: rte.SIntfMap implementations (may be reduced to package private)
+FFFFFFEC->inst-r/1: rte.SClassDesc nextUnit
+FFFFFFE8->inst-r/1: java.lang.String name
+FFFFFFE4->inst-r/1: rte.SPackage pack (skip candidate)
+FFFFFFE0->inst-r/1: rte.SMthdBlock mthds
+0000000C->inst-s/4: int modifier (skip candidate)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.DynamicRuntime at 00100C9C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 3, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100C78->clss-r/1: java.lang.Object first_allocated_object
+00100C74->clss-r/1: java.lang.Object prev_object
+00100C70->clss-r/1: java.lang.Object first_empty_object
+- added statically allocated objects:
+- methods:
+no entry->0010F21C: void createEmptyObjects() (statCall) (stmtCnt==19, 264 bytes)
+no entry->0010F34C: int allocateMemoryBlock(int,int,rte.SClassDesc) (may be reduced to private) (statCall) (stmtCnt==16, 139 bytes)
+no entry->0010F400: int allignedAllocate(int,int) (statCall) (stmtCnt==17, 152 bytes)
+no entry->0010F4C0: void freeMemoryBlock(java.lang.Object) (statCall) (stmtCnt==23, 237 bytes)
+no entry->0010F5D8: boolean objectsAreAdjacent(java.lang.Object,java.lang.Object) (statCall) (stmtCnt==3, 59 bytes)
+no entry->0010F63C: java.lang.Object newInstance(int,int,rte.SClassDesc) (may be reduced to private) (statCall) (stmtCnt==23, 210 bytes)
+no entry->0010F738: rte.SArray newArray(int,int,int,int,java.lang.Object) (may be reduced to private) (statCall) (stmtCnt==13, 160 bytes)
+no entry->0010F800: void newMultArray(rte.SArray[],int,int,int,int,int,int,java.lang.Object) (may be reduced to private) (statCall) (stmtCnt==10, 249 bytes)
+no entry->0010F924: boolean isInstance(java.lang.Object,rte.SClassDesc,boolean) (may be reduced to private) (statCall) (stmtCnt==15, 90 bytes)
+no entry->0010F9A8: rte.SIntfMap isImplementation(java.lang.Object,rte.SIntfDesc,boolean) (may be reduced to private) (statCall) (stmtCnt==12, 80 bytes)
+no entry->0010FA20: boolean isArray(rte.SArray,int,java.lang.Object,int,boolean) (may be reduced to private) (statCall) (stmtCnt==45, 318 bytes)
+no entry->0010FB88: void checkArrayStore(rte.SArray,rte.SArray) (statCall) (stmtCnt==8, 157 bytes)
+- size of code for methods: 2115 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SIntfDesc at 001000A0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SPackage at 00100CD0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 0
+instRelocTableEntries: 7, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100CAC->clss-r/1: rte.SPackage root
+FFFFFFF4->inst-r/1: java.lang.String name (skip candidate)
+FFFFFFF0->inst-r/1: rte.SPackage outer (skip candidate)
+FFFFFFEC->inst-r/1: rte.SPackage subPacks
+FFFFFFE8->inst-r/1: rte.SPackage nextPack
+FFFFFFE4->inst-r/1: rte.SClassDesc units
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SIntfMap at 001000D0
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 4, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+FFFFFFF4->inst-r/1: rte.SIntfDesc owner (may be reduced to package private)
+FFFFFFF0->inst-r/1: rte.SIntfMap next (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class rte.SArray at 00100D00
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 3, instScalarTableSize: 24, instIndirScalarTableSize: 0
+- added vars:
+0000000C->inst-s/4: int length
+00000010->inst-s/4: int _r_dim (may be reduced to package private)
+00000014->inst-s/4: int _r_stdType (may be reduced to package private)
+FFFFFFF4->inst-r/1: java.lang.Object _r_unitType (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.Cursor extends programs.Program at 00100D74
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 0
+instRelocTableEntries: 3, instScalarTableSize: 45, instIndirScalarTableSize: 0
+- added vars:
+0000000C->inst-s/4: int cursor_x
+00000010->inst-s/4: int cursor_y
+00000014->inst-s/4: int width
+00000018->inst-s/4: int height
+0000001C->inst-s/4: int image_height
+00000020->inst-s/8: double speed
+00000028->inst-s/4: int keyboard_cursor_step
+0000002C->inst-s/1: boolean restore_background
+FFFFFFF4->inst-r/1: int[] cursor_background
+00100D48->clss-r/1: int[] CURSOR
+- added statically allocated objects:
+          00105D24: const-array
+- methods:
+no entry->0010FC50: #constr# Cursor() (statCall) (stmtCnt==0, 44 bytes)
+FFFFFFDC->0010FCA4: void init() (statCall) (stmtCnt==5, 64 bytes)
+no entry->0010FD0C: void configure(int,int,int) (statCall) (stmtCnt==3, 25 bytes)
+FFFFFFD8->0010FD50: void update(boolean,byte,byte,byte) (statCall) (stmtCnt==31, 484 bytes)
+no entry->00000000: void setSpeed(double) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->0010FF5C: int getKeyboardCursorSpeed() (statCall) (stmtCnt==1, 8 bytes)
+no entry->0010FF8C: int getCursorX() (statCall) (stmtCnt==1, 8 bytes)
+no entry->0010FFBC: int getCursorY() (statCall) (stmtCnt==1, 8 bytes)
+no entry->0010FFEC: void drawCursor() (may be reduced to private) (statCall) (stmtCnt==6, 196 bytes)
+no entry->00000000: void deleteCursor() (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+no entry->001100D8: void setCursorToCenter() (statCall) (stmtCnt==2, 33 bytes)
+no entry->00110124: void saveCursorBackground() (statCall) (stmtCnt==5, 122 bytes)
+no entry->001101C8: void restoreCursorBackground() (may be reduced to private) (statCall) (stmtCnt==6, 111 bytes)
+no entry->00110260: void disableRestoreBackground() (statCall) (stmtCnt==1, 9 bytes)
+no entry->00110294: void enableRestoreBackground() (may be reduced to private) (statCall) (stmtCnt==1, 9 bytes)
+- size of code for methods: 1121 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.FractalZoomer.ColorGradient at 00100DA8
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 4
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int RAINBOW
+          cnst-c/0: int OTHER_COLORSCALE
+          cnst-c/0: int GREYSCALE
+          cnst-c/0: int BLUE
+          cnst-c/0: int ICE_CRYSTAL
+00100DB8->clss-s/4: int n_scales
+00100D84->clss-r/1: int[] colors
+- added statically allocated objects:
+          00105F48: const-array
+- methods:
+no entry->001102C8: int getNumberOfScales() (statCall) (stmtCnt==1, 10 bytes)
+no entry->001102FC: int rainbow(int) (statCall) (stmtCnt==29, 287 bytes)
+no entry->00110444: int other_colorscale(int) (statCall) (stmtCnt==29, 1274 bytes)
+no entry->00110968: int greyscale(int) (statCall) (stmtCnt==1, 26 bytes)
+no entry->001109AC: int blue(int) (statCall) (stmtCnt==1, 18 bytes)
+no entry->001109E8: int iceCrystal(int) (statCall) (stmtCnt==16, 379 bytes)
+- size of code for methods: 1994 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.FractalZoomer.FractalZoomer extends programs.Program at 00100E34
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 20, statScalarTableSize: 80
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00100E44->clss-s/4: int width
+00100E48->clss-s/4: int total_height
+00100E4C->clss-s/4: int use_height
+00100E54->clss-s/8: double aspect
+00100E5C->clss-s/4: int cursor_x (skip candidate)
+00100E60->clss-s/4: int cursor_y (skip candidate)
+00100E64->clss-s/4: int cursor_speed (skip candidate)
+00100E68->clss-s/4: int fractal_type
+00100E6C->clss-s/4: int color_scale
+00100E70->clss-s/4: int iterations
+00100E74->clss-s/4: int decimate
+00100E78->clss-s/4: int zoom_speed
+00100E7C->clss-s/8: double center_x
+00100E84->clss-s/8: double center_y
+00100E8C->clss-s/8: double radius
+00100E08->clss-r/1: gui.elements.GUIContainer container (may be reduced to private)
+00100E04->clss-r/1: gui.elements.GUIContainer zoom_container
+00100E00->clss-r/1: gui.elements.DropDown fractal_type_picker
+00100DFC->clss-r/1: gui.elements.Label fractal_type_label (may be reduced to private)
+00100DF8->clss-r/1: java.lang.String[] entries
+00100DF4->clss-r/1: gui.elements.ColorScalePicker color_scale_picker
+00100DF0->clss-r/1: gui.elements.Label color_scale_label (may be reduced to private)
+00100DEC->clss-r/1: java.lang.String color_scale_label_text (skip candidate)
+00100DE8->clss-r/1: gui.elements.Button iterations_plus_button (may be reduced to private)
+00100DE4->clss-r/1: gui.elements.Button iterations_minus_button (may be reduced to private)
+00100DE0->clss-r/1: gui.elements.Label iterations_description_label (may be reduced to private)
+00100DDC->clss-r/1: gui.elements.Label iterations_label
+00100DD8->clss-r/1: char[] iterations_label_text
+00100DD4->clss-r/1: gui.elements.Button decimate_plus_button (may be reduced to private)
+00100DD0->clss-r/1: gui.elements.Button decimate_minus_button (may be reduced to private)
+00100DCC->clss-r/1: gui.elements.Label decimate_description_label (may be reduced to private)
+00100DC8->clss-r/1: gui.elements.Label decimate_label
+00100DC4->clss-r/1: char[] decimate_label_text
+00100DC0->clss-r/1: gui.elements.Slider zoom_slider
+00100DBC->clss-r/1: gui.elements.Label zoom_label (may be reduced to private)
+- added statically allocated objects:
+          00105F84: ZOOM SPEED
+          00105FD8: FRACTAL TYPE
+          00106030: COLOR SCALE
+          00106088: DECIMATION
+          001060DC: +
+          00106120:    
+          00106168: -
+          001061AC: ITERATIONS
+          00106200: +
+          00106244:    
+          0010628C: -
+          001062D0: COLOR SCALE
+          00106328: MULTIBROT 3
+          00106380: BURNING SHIP
+          001063D8: MANDELBROT
+          0010645C: const-array
+- methods:
+FFFFFFDC->00110B8C: void init() (statCall) (stmtCnt==65, 1764 bytes)
+no entry->00111298: void configure(int,int,int) (statCall) (stmtCnt==4, 60 bytes)
+FFFFFFD8->001112FC: void update(boolean,byte,byte,byte) (statCall) (stmtCnt==65, 773 bytes)
+no entry->0011162C: void draw() (statCall) (stmtCnt==8, 134 bytes)
+no entry->001116DC: void drawFractal() (may be reduced to private) (statCall) (stmtCnt==7, 201 bytes)
+no entry->001117D0: void zoom(boolean) (may be reduced to private) (statCall) (stmtCnt==3, 60 bytes)
+no entry->00111834: void setCenterInPixel(int,int) (may be reduced to private) (statCall) (stmtCnt==6, 189 bytes)
+no entry->0011191C: void setFractalType(int) (statCall) (stmtCnt==14, 227 bytes)
+no entry->00111A28: void setColorScale(int) (statCall) (stmtCnt==1, 15 bytes)
+no entry->00000000: void setMaxIterations(int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void setDecimation(int) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00111A60: void setZoomSpeed(int) (statCall) (stmtCnt==1, 15 bytes)
+no entry->00111A98: void halfIterations() (statCall) (stmtCnt==3, 32 bytes)
+no entry->00111AE0: void doubleIterations() (statCall) (stmtCnt==3, 33 bytes)
+no entry->00111B2C: void halfDecimation() (statCall) (stmtCnt==3, 32 bytes)
+no entry->00111B74: void doubleDecimation() (statCall) (stmtCnt==3, 31 bytes)
+no entry->00000000: int getFractalType() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: int getColorScale() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00111BBC: int getIterations() (statCall) (stmtCnt==1, 10 bytes)
+no entry->00111BF0: int getDecimation() (statCall) (stmtCnt==1, 10 bytes)
+- size of code for methods: 3586 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.FractalZoomer.Fractal (may be reduced to package private) at 00100EBC
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 2, statScalarTableSize: 20
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int MANDELBROT (may be reduced to package private)
+          cnst-c/0: int BURNING_SHIP (may be reduced to package private)
+          cnst-c/0: int MULTIBROT_3 (may be reduced to package private)
+00100ECC->clss-s/4: int width
+00100ED0->clss-s/4: int height
+00100ED4->clss-s/8: double aspect
+00100E98->clss-r/1: double[] x_trajectory
+00100E94->clss-r/1: double[] y_trajectory
+00100EDC->clss-s/4: int idx_trajectory (skip candidate)
+- added statically allocated objects:
+- methods:
+no entry->00111C24: void init(int,int) (may be reduced to package private) (statCall) (stmtCnt==5, 98 bytes)
+no entry->00111CB0: void drawMandelbrot(double,double,double,int,int,int) (may be reduced to package private) (statCall) (stmtCnt==49, 1142 bytes)
+no entry->00112150: void drawMultibrot3(double,double,double,int,int,int) (may be reduced to package private) (statCall) (stmtCnt==49, 1219 bytes)
+no entry->0011263C: void drawBurningShip(double,double,double,int,int,int) (may be reduced to package private) (statCall) (stmtCnt==49, 1174 bytes)
+- size of code for methods: 3633 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.Program (may be reduced to protected) at 00100D38
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC  abstract: void init() (dynaCall) (stmtCnt==0, 0 bytes)
+FFFFFFD8  abstract: void update(boolean,byte,byte,byte) (dynaCall) (stmtCnt==0, 0 bytes)
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.PagefaultTrigger extends programs.Program at 00100F08
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+- methods:
+FFFFFFDC->00112AFC: void init() (statCall) (stmtCnt==0, 5 bytes)
+FFFFFFD8->00112B2C: void update(boolean,byte,byte,byte) (statCall) (stmtCnt==0, 7 bytes)
+no entry->00000000: void triggerPagefault(boolean,boolean) (skip candidate) (statCall) (stmtCnt==8, 0 bytes)
+- size of code for methods: 12 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.InfiniteLoop extends programs.Program at 00100F40
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+- added statically allocated objects:
+          00106480: INFINITE LOOP RUNNING
+- methods:
+FFFFFFDC->00112B5C: void init() (statCall) (stmtCnt==0, 5 bytes)
+FFFFFFD8->00112B8C: void update(boolean,byte,byte,byte) (statCall) (stmtCnt==2, 20 bytes)
+- size of code for methods: 25 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.TextEditor.TextEditor extends programs.Program at 00100F7C
+clssRelocTableEntries: 10, clssScalarTableSize: 16
+statRelocTableEntries: 1, statScalarTableSize: 29
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: int SYMBOL_BUFFER_SIZE (may be reduced to private)
+00100F50->clss-r/1: programs.TextEditor.TextChar[] symbols (may be reduced to private)
+00100F8C->clss-s/4: int start (may be reduced to private)
+00100F90->clss-s/4: int end (may be reduced to private)
+00100F94->clss-s/4: int cursor_pos (may be reduced to private)
+00100F98->clss-s/4: int next_free (may be reduced to private)
+00100F9C->clss-s/4: int array_end (may be reduced to private)
+00100FA0->clss-s/4: int first_deleted_field (may be reduced to private)
+00100FA4->clss-s/4: int prev_deleted_field (may be reduced to private)
+00100FA8->clss-s/1: boolean insert_mode_enabled (may be reduced to private)
+- added statically allocated objects:
+          001064EC: OVERWRITE MODE - PRESS CTRL+I FOR INSERT MODE
+          00106588: INSERT MODE - PRESS CTRL+O FOR OVERWRITE MODE
+- methods:
+FFFFFFDC->00112BC8: void init() (statCall) (stmtCnt==8, 200 bytes)
+FFFFFFD8->00112CB8: void update(boolean,byte,byte,byte) (statCall) (stmtCnt==24, 314 bytes)
+no entry->00112E1C: void moveCursorLeft() (may be reduced to private) (statCall) (stmtCnt==4, 78 bytes)
+no entry->00112E94: void moveCursorRight() (may be reduced to private) (statCall) (stmtCnt==4, 78 bytes)
+no entry->00112F0C: void addSymbol(char) (may be reduced to private) (statCall) (stmtCnt==48, 1064 bytes)
+no entry->0011335C: void deleteSymbol(boolean) (may be reduced to private) (statCall) (stmtCnt==45, 988 bytes)
+no entry->00113760: void switchToInsertMode() (may be reduced to private) (statCall) (stmtCnt==1, 12 bytes)
+no entry->00113794: void switchToOverwriteMode() (may be reduced to private) (statCall) (stmtCnt==1, 12 bytes)
+no entry->001137C8: void printTextScreen() (may be reduced to private) (statCall) (stmtCnt==29, 324 bytes)
+- size of code for methods: 3070 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class programs.TextEditor.TextChar (may be reduced to package private) at 00100FCC
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 24, instIndirScalarTableSize: 0
+- added vars:
+0000000C->inst-s/2: char symbol (may be reduced to package private)
+00000010->inst-s/4: int next (may be reduced to package private)
+00000014->inst-s/4: int prev (may be reduced to package private)
+- added statically allocated objects:
+- methods:
+- size of code for methods: 0 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class lib.Complex at 00100FFC
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 32, instIndirScalarTableSize: 0
+- added vars:
+00000010->inst-s/8: double re
+00000018->inst-s/8: double im
+- added statically allocated objects:
+          skipped : , 
+- methods:
+no entry->00000000: #constr# Complex() (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: #constr# Complex(double,double) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void setReal(double) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void setImag(double) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00113934: double getReal() (may be reduced to private) (statCall) (stmtCnt==1, 8 bytes)
+no entry->00113964: double getImag() (may be reduced to private) (statCall) (stmtCnt==1, 8 bytes)
+no entry->00000000: void conjugate() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void add(lib.Complex) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void subtract(lib.Complex) (skip candidate) (statCall) (stmtCnt==2, 0 bytes)
+no entry->00000000: void multiply(lib.Complex) (skip candidate) (statCall) (stmtCnt==4, 0 bytes)
+no entry->00000000: void divide(lib.Complex) (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+no entry->00000000: void pow(int) (skip candidate) (statCall) (stmtCnt==10, 0 bytes)
+no entry->00000000: double abs() (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00000000: void print() (skip candidate) (statCall) (stmtCnt==5, 0 bytes)
+- size of code for methods: 16 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class lib.Math at 0010102C
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+          cnst-c/0: double HALF_PI
+          cnst-c/0: double PI (may be reduced to private)
+          cnst-c/0: double THREE_HALF_PI (may be reduced to private)
+          cnst-c/0: double TWO_PI (may be reduced to private)
+- added statically allocated objects:
+- methods:
+no entry->00113994: int integerLength(int) (statCall) (stmtCnt==8, 56 bytes)
+no entry->001139F4: void intToString(int,char[]) (statCall) (stmtCnt==8, 164 bytes)
+no entry->00113AC0: long abs(long) (statCall) (stmtCnt==1, 53 bytes)
+no entry->00113B20: long log(long,long) (statCall) (stmtCnt==6, 225 bytes)
+no entry->00113C2C: double pow(double,long) (statCall) (stmtCnt==5, 90 bytes)
+no entry->00113CB0: double fabs(double) (statCall) (stmtCnt==1, 40 bytes)
+no entry->00113D00: double fmod(double,double) (may be reduced to private) (statCall) (stmtCnt==4, 52 bytes)
+no entry->00113D5C: double sin(double) (statCall) (stmtCnt==23, 543 bytes)
+no entry->00113FA4: double cos(double) (statCall) (stmtCnt==1, 38 bytes)
+no entry->00000000: double tan(double) (skip candidate) (statCall) (stmtCnt==1, 0 bytes)
+no entry->00113FF4: double sqrt(double) (statCall) (stmtCnt==18, 224 bytes)
+- size of code for methods: 1485 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class symbols.SymbolResolver at 00101064
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 2, statScalarTableSize: 1
+instRelocTableEntries: 2, instScalarTableSize: 12, instIndirScalarTableSize: 0
+- added vars:
+00101040->clss-r/1: java.lang.String class_name (may be reduced to private)
+0010103C->clss-r/1: java.lang.String method_name (may be reduced to private)
+00101074->clss-s/1: boolean syminfo_found (may be reduced to private)
+- added statically allocated objects:
+          00106624: 
+          00106664: 
+- methods:
+no entry->001140FC: void _resolve_internal(rte.SPackage,int) (statCall) (stmtCnt==23, 210 bytes)
+no entry->001141F8: symbols.SymbolInfo resolve(int) (statCall) (stmtCnt==5, 101 bytes)
+- size of code for methods: 311 bytes
+- added imports:
+- added interface-maps:
+
+----------
+class symbols.SymbolInfo (may be reduced to package private) at 00101098
+clssRelocTableEntries: 8, clssScalarTableSize: 16
+statRelocTableEntries: 0, statScalarTableSize: 0
+instRelocTableEntries: 4, instScalarTableSize: 13, instIndirScalarTableSize: 0
+- added vars:
+0000000C->inst-s/1: boolean syminfo_found
+FFFFFFF4->inst-r/1: java.lang.String class_name
+FFFFFFF0->inst-r/1: java.lang.String method_name
+- added statically allocated objects:
+- methods:
+no entry->00114288: #constr# SymbolInfo(boolean,java.lang.String,java.lang.String) (may be reduced to package private) (statCall) (stmtCnt==3, 31 bytes)
+- size of code for methods: 31 bytes
+- added imports:
+- added interface-maps:
+
